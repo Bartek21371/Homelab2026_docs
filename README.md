@@ -1,3 +1,4 @@
+# Homelab 2026
 *Homelab Infrastructure Documentation*
 ![](Attachments/Rackphoto.jpg)
 
@@ -6,8 +7,8 @@ This is my first homelab, which allow me to learn about networking,administratio
 Homelab helping me not only in learning but also provide services which allow me to save money on subscriptions or are usefull.
 
 ## 2. Infrastructure Overview
-General diagram of infrastructure:![[Homelab_Diagram_INF.svg]]
-[[homelab.drawio]]
+General diagram of infrastructure:![](Attachments/Homelab_Diagram_INF.svg)
+
 ### Tech stack
 
 <table>
@@ -60,7 +61,7 @@ General diagram of infrastructure:![[Homelab_Diagram_INF.svg]]
 
 ## 3. Network
 Diagram of network:
-![[Homelab_network.png]]
+![](Attachments/Homelab_network.png)
 
 	Access of VLANs:
 		VLAN 10 (Managment):
