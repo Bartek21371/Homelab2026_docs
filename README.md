@@ -86,8 +86,8 @@ There is also MagicDNS from tailscale for services:
 ## 4. Hardware
 🔴**LANBERG Open Rack 10″ 9U 280x300 mm** \
 🔴**Patch panel Lanberg PPU6-9012-B 12 port 1U 10" cat.6** \
-🔴**Shelf to rack 10" 310mm Lanberg (1U/254x180mm)** 
-🟢**Mini PC**: 
+🔴**Shelf to rack 10" 310mm Lanberg (1U/254x180mm)**
+🟢**Mini PC**:
   - Dell Optiplex 7040 
   - CPU: i5-6500T 
   - RAM: 32GB 2666MHz DDR4 (Micron) 
