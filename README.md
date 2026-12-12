@@ -1,5 +1,5 @@
 *Homelab Infrastructure Documentation*
-![[Attachments/Rackphoto.jpg]]
+![](Attachments/Rackphoto.jpg)
 
 ## 1. About
 This is my first homelab, which allow me to learn about networking,administration,devops.
