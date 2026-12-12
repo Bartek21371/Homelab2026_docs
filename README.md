@@ -93,6 +93,7 @@ There is also MagicDNS from tailscale for services:
   - RAM: 32GB 2666MHz DDR4 (Micron)
   - SSD: 256GB (Samsung PM991a NVMe)
   - HDD: 1TB (HDD-TOSHIBA_MQ01ABD100)
+
 🔵**Router TP-LINK Archer C6 v2.0** \
 🔵**Switch TP-LINK SG108E** \
 🟡**Power strip PDU RACK 10" 1U 16A 4xSCHUKO 1.8m Qoltec**
